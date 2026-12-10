@@ -1,0 +1,640 @@
+<!doctype html>
+<html lang="zh-TW" class="transparentSkybridgeBackground desktopSkybridge light" data-theme="light" style="color-scheme: light; --safe-area-inset-top: 0px; --safe-area-inset-bottom: 0px; --safe-area-inset-left: 0px; --safe-area-inset-right: 0px;"><head><style>@layer sandbox-defaults{html,body,#root{margin:0;padding:0}}</style><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Brandstorm 2027 | Team Atelier</title><style>
+:root{--paper:#f7f5ef;--white:#fffefa;--ink:#263e34;--muted:#64756a;--line:#d8dfd5;--sage:#e3ebe1;--gold:#a1815c;--rose:#f0e4df;--serif:Georgia,'Noto Serif TC',serif}*{box-sizing:border-box}[hidden]{display:none!important}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.65 -apple-system,BlinkMacSystemFont,'Noto Sans TC','Microsoft JhengHei',sans-serif}button,input,textarea,select{font:inherit}button{cursor:pointer}a{color:inherit;text-underline-offset:4px}header{background:var(--ink);color:#f9f5ec;padding:43px max(5vw,20px);position:relative;overflow:hidden}header:after{content:'';position:absolute;right:7%;top:-105px;width:320px;height:320px;border:1px solid #c3d2bd55;border-radius:50%;box-shadow:0 0 0 30px #c3d2bd10,0 0 0 65px #c3d2bd0b;animation:breathe 9s ease-in-out infinite;pointer-events:none}header>*{position:relative;z-index:1}header p{color:#d9e4d6}.eyebrow{font-size:11px;letter-spacing:.18em;text-transform:uppercase;font-weight:650;color:var(--muted)}header .eyebrow{color:#c0d3bc}h1,h2,h3,p{margin:0}h1{font:clamp(37px,6vw,69px)/1.1 var(--serif);letter-spacing:-.04em;margin:12px 0}h2{font:31px/1.25 var(--serif);margin:5px 0 12px}h3{font-size:16px}main{max-width:1220px;margin:auto;padding:0 24px 55px}nav{display:flex;flex-wrap:wrap;gap:9px 20px;position:sticky;top:0;z-index:5;background:var(--paper);padding:15px 0;border-bottom:1px solid var(--line)}nav a{text-decoration:none;font-size:13px;color:var(--muted);font-weight:650}nav a:hover{text-decoration:underline}section{margin-top:34px;scroll-margin-top:88px}.intro,.muted{color:var(--muted)}.intro{margin-bottom:15px;font-size:14px}small{font-size:12px;color:var(--muted)}.grid{display:grid;gap:13px}.stats,.timeline{grid-template-columns:repeat(4,minmax(0,1fr))}.card{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:18px;min-width:0}.num{font:35px/1.3 var(--serif);margin:8px 0 4px}.bar{height:7px;background:#e8ece5;border-radius:8px;overflow:hidden;margin-top:10px}.bar span{display:block;background:#74917b;height:100%;transition:width .3s}.strip{background:var(--sage);padding:12px 15px;border-radius:9px;margin-top:12px;font-size:13px}.milestone{border-top:3px solid #8ca28f}.milestone.future{border-top-color:#b7a78f}.milestone time{display:block;font:25px/1.3 var(--serif);margin:10px 0}.milestone p{font-size:13px;color:var(--muted);margin-top:5px}.pill{border:1px solid var(--line);border-radius:30px;padding:2px 8px;font-size:11px;color:var(--muted);white-space:nowrap}.pill.current{background:var(--sage);color:#31553d}.pill.late{background:var(--rose);color:#8b4c3b}.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.between{justify-content:space-between}.button{background:#365342;color:white;border:1px solid #365342;border-radius:7px;padding:8px 12px;font-size:13px;font-weight:600;text-decoration:none}.button.secondary{background:transparent;border-color:#bfcbbf;color:var(--ink)}.button.danger{background:transparent;border-color:#ddc5bb;color:#8b4c3b}.button:hover{filter:brightness(1.12)}.workgrid{grid-template-columns:285px minmax(0,1fr);align-items:start}.weeklist{display:grid;gap:7px;max-height:770px;overflow:auto;padding-right:3px}.week{width:100%;border:1px solid var(--line);background:var(--white);color:var(--ink);text-align:left;border-radius:9px;padding:10px 12px}.week.active{background:var(--sage);border-color:#91a994}.week .bar{height:4px}.weektitle{font-size:13px;font-weight:650}.detail{display:grid;gap:14px}.detailtitle{font:26px/1.3 var(--serif);margin:6px 0}.task{display:grid;grid-template-columns:24px minmax(0,1fr) 125px 25px;gap:9px;align-items:center;border-bottom:1px solid #e7ebe4;padding:10px 0}.task.done .taskname{text-decoration:line-through;color:var(--muted)}input[type=checkbox]{width:18px;height:18px;accent-color:#587960}.task select{font-size:12px;padding:5px}.x{border:0;background:transparent;color:var(--muted);font-size:18px}.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:13px 0}.wide{grid-column:1/-1}label{display:block;font-size:12px;font-weight:650;color:var(--muted);margin-bottom:4px}input:not([type=checkbox]),select,textarea{border:1px solid #ccd6ca;border-radius:7px;background:#fffefa;color:var(--ink);padding:8px 10px;width:100%;min-width:0}textarea{min-height:82px;resize:vertical}.status{font-size:12px;color:var(--muted);margin-top:7px;min-height:18px}.history button{width:100%;border:0;border-bottom:1px solid var(--line);background:transparent;color:var(--ink);padding:10px 0;text-align:left;display:flex;justify-content:space-between;gap:8px}.history button:hover{color:var(--gold)}.links,.ideas{grid-template-columns:repeat(2,minmax(0,1fr))}.idea{border-left:3px solid #8ca28f}.idea h3{overflow-wrap:anywhere;font-size:18px;margin:8px 0}.idea p{white-space:pre-wrap;overflow-wrap:anywhere}.idea .meta{font-size:12px;color:var(--muted);margin-top:6px}.idea .ref{font-size:12px;overflow-wrap:anywhere}.idea .row{margin-top:9px}.callout{border-left:3px solid var(--gold);padding:10px 14px;background:#f1ebe2;font-size:13px;margin-bottom:12px}.linkrow{display:flex;gap:8px;align-items:center}.linkrow a{flex-shrink:0;font-size:12px}footer{margin-top:35px;border-top:1px solid var(--line);padding-top:15px;color:var(--muted);font-size:12px}@keyframes breathe{50%{transform:scale(1.06)}}@media(max-width:800px){.stats,.timeline{grid-template-columns:repeat(2,minmax(0,1fr))}.workgrid{grid-template-columns:1fr}.weeklist{max-height:260px;grid-template-columns:repeat(2,minmax(0,1fr))}main{padding:0 15px 40px}nav{position:static}section{scroll-margin-top:12px}.links,.ideas{grid-template-columns:1fr}}@media(max-width:480px){.card{padding:13px}.fields,.weeklist{grid-template-columns:1fr}.task{grid-template-columns:22px minmax(0,1fr) 28px}.task select{grid-column:2;grid-row:2}.task .x{grid-column:3;grid-row:1}.num{font-size:29px}}@media(prefers-reduced-motion:reduce){*,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style><style>html, body, #root {
+      margin-top: 0; margin-bottom: 0; padding-top: 0; padding-bottom: 0;
+      
+    }
+html,body,#root{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}html,body{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen,Ubuntu,Cantarell,Helvetica Neue,Arial,sans-serif!important}button,input,textarea,select{font-family:inherit}html{background-color:transparent}html.chatgptOled.dark,html.mobileSkybridge.dark{background-color:#000}@supports (font: -apple-system-body){html.mobileSkybridge{font:-apple-system-body}}html.desktopSkybridge.dark{background-color:#1e1e1e}html.transparentSkybridgeBackground,html.transparentSkybridgeBackground.dark{background-color:transparent}html.androidSkybridge,html.androidSkybridge body,html.androidSkybridge *{-webkit-tap-highlight-color:rgba(255,255,255,0)}html.androidSkybridge *::selection,html.androidSkybridge *::-moz-selection{background:#fff0;color:inherit}</style></head><body><header><div class="eyebrow">L’Oréal Brandstorm 2027 · Team workspace</div><h1>The Beauty Atelier.</h1><p>AI-powered skin health and beauty — Be the pioneers!</p></header><main><nav><a href="#overview">總覽</a><a href="#calendar">官方賽程</a><a href="#weekly">每週進度</a><a href="#ideas">Idea Bank</a><a href="#archive">會議紀錄庫</a><a href="#resources">共編資源</a><a href="#share">分享與備份</a></nav>
+<section id="overview"><div class="eyebrow">01 / Dashboard</div><h2>Our journey to Paris.</h2><div class="grid stats"><div class="card"><div class="eyebrow">繳件截止倒數</div><div class="num" id="countSubmit">81 天</div><small>2027.03.01</small></div><div class="card"><div class="eyebrow">台北初賽倒數</div><div class="num" id="countPitch">96 天</div><small>2027.03.16</small></div><div class="card"><div class="eyebrow">繳件前任務完成率</div><div class="num" id="overall">0%</div><div class="bar"><span id="overallBar" style="width: 0%;"></span></div><small id="overallDetail">0 / 36 項繳件前任務</small></div><div class="card"><div class="eyebrow">團隊紀錄</div><div class="num" id="meetingCount">0 場</div><small id="ideaCount">0 個 Idea</small></div></div><div class="strip" id="nextAction">本週焦點：團隊 kickoff ｜ 下一步：確認三人目標、固定會議時間及實體會議頻率</div></section>
+<section id="calendar"><div class="eyebrow">02 / Official milestones</div><h2>競賽時間軸</h2><p class="intro">官方日期與待確認日期分開標示；後續以主辦方通知為準。</p><div class="grid timeline"><div class="card milestone"><span class="pill">校園活動</span><time>12.16</time><h3>臺北大學說明會</h3><p>2026/12/16 12:10–13:10；公共事務學院 119，出發前再確認。</p></div><div class="card milestone future"><span class="pill">待場次公告</span><time>2027.01 起</time><h3>官方線上學習資源</h3><p>追蹤主題講座及 NVIDIA AI 學習資源。</p></div><div class="card milestone"><span class="pill current">已公布</span><time>03.01</time><h3>報名與繳件截止</h3><p>3 人組隊、3 頁英文簡報、3 分鐘英文影片。內部目標 2/26 完稿。</p></div><div class="card milestone"><span class="pill current">已公布</span><time>03.16</time><h3>台北實體初賽</h3><p>無書審淘汰制；全員出席，場地與時段待通知。</p></div><div class="card milestone future"><span class="pill">日期待公告</span><time>春季</time><h3>台灣區後續晉級</h3><p>依評選結果及主辦方安排準備決賽。</p></div><div class="card milestone future"><span class="pill">日期待公告</span><time>Paris</time><h3>全球總決賽</h3><p>台灣冠軍代表參賽，細節待官方公告。</p></div></div><p class="muted" style="margin-top:9px;font-size:12px">來源：<a href="https://brandstorm.loreal.com/zh" target="_blank" rel="noopener">Brandstorm 官網</a> · <a href="https://career.ntu.edu.tw/board/detail/sn/4800" target="_blank" rel="noopener">臺大公告</a> · <a href="https://www.facebook.com/lorealtaiwan/" target="_blank" rel="noopener">台灣萊雅</a></p></section>
+<section id="weekly"><div class="eyebrow">03 / Weekly sprint &amp; meeting notes</div><h2>每週進度與會議紀錄</h2><p class="intro">每週有明確產出；會議時間及實體聚會頻率由團隊共同確認。</p><div class="grid workgrid"><aside><div class="row between" style="margin-bottom:8px"><h3>Weekly roadmap</h3><button class="button secondary" id="goCurrent">本週</button></div><div class="weeklist" id="weeklist"><button class="week active" data-week="0"><div class="row between"><small>W01 · 12/12 – 12/18</small><span class="pill current">本週 / 即將開始</span></div><div class="weektitle">團隊 kickoff</div><div class="bar"><span style="width:0%"></span></div></button><button class="week " data-week="1"><div class="row between"><small>W02 · 12/19 – 12/25</small><span class="pill ">待開始</span></div><div class="weektitle">市場與品牌地圖</div><div class="bar"><span style="width:0%"></span></div></button><button class="week " data-week="2"><div class="row between"><small>W03 · 12/26 – 01/01</small><span class="pill ">待開始</span></div><div class="weektitle">使用者訪談 I</div><div class="bar"><span style="width:0%"></span></div></button><button class="week " data-week="3"><div class="row between"><small>W04 · 01/02 – 01/08</small><span class="pill ">待開始</span></div><div class="weektitle">洞察與創意庫</div><div class="bar"><span style="width:0%"></span></div></button><button class="week " data-week="4"><div class="row between"><small>W05 · 01/09 – 01/15</small><span class="pill ">待開始</span></div><div class="weektitle">創意篩選</div><div class="bar"><span style="width:0%"></span></div></button><button class="week " data-week="5"><div class="row between"><small>W06 · 01/16 – 01/22</small><span class="pill ">待開始</span></div><div class="weektitle">鎖定核心題目</div><div class="bar"><span style="width:0%"></span></div></button><button class="week " data-week="6"><div class="row between"><small>W07 · 01/23 – 01/29</small><span class="pill ">待開始</span></div><div class="weektitle">AI 與產品架構</div><div class="bar"><span style="width:0%"></span></div></button><button class="week " data-week="7"><div class="row between"><small>W08 · 01/30 – 02/05</small><span class="pill ">待開始</span></div><div class="weektitle">原型與商業模式</div><div class="bar"><span style="width:0%"></span></div></button><button class="week " data-week="8"><div class="row between"><small>W09 · 02/06 – 02/12</small><span class="pill ">待開始</span></div><div class="weektitle">原型測試</div><div class="bar"><span style="width:0%"></span></div></button><button class="week " data-week="9"><div class="row between"><small>W10 · 02/13 – 02/19</small><span class="pill ">待開始</span></div><div class="weektitle">英文故事線</div><div class="bar"><span style="width:0%"></span></div></button><button class="week " data-week="10"><div class="row between"><small>W11 · 02/20 – 02/26</small><span class="pill ">待開始</span></div><div class="weektitle">內部完稿</div><div class="bar"><span style="width:0%"></span></div></button><button class="week " data-week="11"><div class="row between"><small>W12 · 02/27 – 03/01</small><span class="pill ">待開始</span></div><div class="weektitle">官方繳件</div><div class="bar"><span style="width:0%"></span></div></button><button class="week " data-week="12"><div class="row between"><small>W13 · 03/02 – 03/08</small><span class="pill ">待開始</span></div><div class="weektitle">初賽演練 I</div><div class="bar"><span style="width:0%"></span></div></button><button class="week " data-week="13"><div class="row between"><small>W14 · 03/09 – 03/15</small><span class="pill ">待開始</span></div><div class="weektitle">初賽演練 II</div><div class="bar"><span style="width:0%"></span></div></button><button class="week " data-week="14"><div class="row between"><small>W15 · 03/16 – 03/16</small><span class="pill ">待開始</span></div><div class="weektitle">台北實體初賽</div><div class="bar"><span style="width:0%"></span></div></button><button class="week " data-week="15"><div class="row between"><small>NEXT · 日期待公告</small><span class="pill ">待晉級</span></div><div class="weektitle">台灣決賽準備（若晉級）</div><div class="bar"><span style="width:0%"></span></div></button><button class="week " data-week="16"><div class="row between"><small>NEXT · 日期待公告</small><span class="pill ">待晉級</span></div><div class="weektitle">巴黎全球賽（若晉級）</div><div class="bar"><span style="width:0%"></span></div></button></div></aside><div class="detail"><article class="card"><div class="row between"><div class="eyebrow" id="weekPhase">W01 / Align</div><span class="pill current" id="weekStatus">本週 / 即將開始</span></div><div class="detailtitle" id="weekTitle">團隊 kickoff</div><p id="weekGoal" class="muted">12/12 – 12/18 ｜ 建立共識與研究分工</p><div class="bar"><span id="weekBar" style="width: 0%;"></span></div><div class="row between" style="margin-top:13px"><h3>本週交付清單</h3><small id="weekProgress">0/3 完成</small></div><div id="tasks"><div class="task "><input type="checkbox" data-done="0" aria-label="完成任務 確認三人目標、固定會議時間及實體會議頻率"><div class="taskname">確認三人目標、固定會議時間及實體會議頻率</div><select data-owner="0" aria-label="負責人"><option value="">待分工</option><option value="0">Jessica</option><option value="1">Jean</option><option value="2">Johnny</option><option value="all">全員</option></select><button class="x" data-remove="0" aria-label="刪除任務">×</button></div><div class="task "><input type="checkbox" data-done="1" aria-label="完成任務 完成報名資格確認、建立官方帳號與共編資料夾"><div class="taskname">完成報名資格確認、建立官方帳號與共編資料夾</div><select data-owner="1" aria-label="負責人"><option value="">待分工</option><option value="0">Jessica</option><option value="1">Jean</option><option value="2">Johnny</option><option value="all">全員</option></select><button class="x" data-remove="1" aria-label="刪除任務">×</button></div><div class="task "><input type="checkbox" data-done="2" aria-label="完成任務 每人研究一個 LDB 品牌與一個既有 AI 方案"><div class="taskname">每人研究一個 LDB 品牌與一個既有 AI 方案</div><select data-owner="2" aria-label="負責人"><option value="">待分工</option><option value="0">Jessica</option><option value="1">Jean</option><option value="2">Johnny</option><option value="all">全員</option></select><button class="x" data-remove="2" aria-label="刪除任務">×</button></div></div><form id="addTask" class="row" style="margin-top:12px"><input id="newTask" aria-label="新增任務" placeholder="新增一項任務…" required="" maxlength="250" style="flex:1;min-width:130px"><button class="button secondary">＋ 新增</button></form></article><article class="card"><div class="row between"><h3>本週會議紀錄</h3><button class="button secondary" id="newMeeting">＋ 新增一場</button></div><div class="history" id="meetingList"><small>本週尚無已儲存紀錄。</small></div><form id="meetingForm"><div class="fields"><div><label for="mDate">日期</label><input type="date" id="mDate" required=""></div><div><label for="mPeople">出席 / 主持人</label><input id="mPeople" placeholder="Jessica、…"></div><div class="wide"><label for="mTopics">討論內容 / 分享洞察</label><textarea id="mTopics" placeholder="新的研究發現、討論的點子…"></textarea></div><div class="wide"><label for="mDecisions">決策 &amp; 原因</label><textarea id="mDecisions"></textarea></div><div class="wide"><label for="mActions">下一步 / 負責人 / Deadline</label><textarea id="mActions"></textarea></div><div class="wide"><label for="mBlockers">卡關、待確認 &amp; 需要支援</label><textarea id="mBlockers"></textarea></div><div><label for="mNext">下次開會時間</label><input id="mNext"></div><div><label for="mLink">附件或共編紀錄連結</label><input id="mLink" type="url" placeholder="https://..."></div></div><div class="row"><button class="button" type="submit">儲存會議紀錄</button><button class="button secondary" id="copyMeeting" type="button">複製到群組</button><button class="button danger" id="deleteMeeting" type="button" hidden="">刪除本場</button></div><div class="status" id="meetingStatus" role="status">新增會議紀錄</div></form></article></div></div></section>
+<section id="ideas"><div class="eyebrow">04 / Idea bank</div><h2>Ideas in progress.</h2><p class="intro">突然想到的痛點、產品、AI 應用或有趣的案例，都可以先記下來。不需要是完整提案，也不用等開會。</p><div class="card"><div class="row between"><h3 id="ideaFormTitle">＋ 隨手記一個 Idea</h3><button type="button" class="button secondary" id="cancelIdea" hidden="">取消編輯</button></div><form id="ideaForm"><div class="fields"><div><label for="iTitle">Idea 名稱（可留空）</label><input id="iTitle" placeholder="例如：敏感肌日常觀察"></div><div><label for="iAuthor">提出者</label><input id="iAuthor" placeholder="你的名字"></div><div class="wide"><label for="iContent">靈感 / 想法 / 發現的痛點 *</label><textarea id="iContent" required="" placeholder="想到什麼就先寫下來… 不用完整，也不用先驗證。"></textarea></div><div><label for="iRef">參考資料（選填）</label><input id="iRef" placeholder="網址、品牌、文章或關鍵字"></div><div><label for="iStatus">目前狀態</label><select id="iStatus"><option>待討論</option><option>研究中</option><option>值得驗證</option><option>暫不採用</option></select></div></div><button class="button" type="submit" id="ideaSubmit">儲存 Idea</button><div class="status" id="ideaStatus" role="status"></div></form></div><div class="row between" style="margin:17px 0 10px"><h3>所有靈感 <small id="ideaTotal">（0）</small></h3><div class="row"><select id="ideaFilter" aria-label="篩選狀態" style="width:auto"><option value="">所有狀態</option><option>待討論</option><option>研究中</option><option>值得驗證</option><option>暫不採用</option></select><button class="button secondary" id="exportIdeas">匯出 Ideas .md</button></div></div><input id="ideaSearch" aria-label="搜尋靈感" placeholder="搜尋名稱、內容、提出者…" style="margin-bottom:10px"><div class="grid ideas" id="ideaList"><div class="card muted">還沒有靈感紀錄。有想法就先寫下來吧！</div></div></section>
+<section id="archive"><div class="eyebrow">05 / Knowledge library</div><h2>會議紀錄庫</h2><div class="card"><div class="row between"><h3>所有已儲存會議</h3><button class="button secondary" id="downloadNotes">匯出全部紀錄 .md</button></div><div class="history" id="archiveList"><p class="muted" style="margin-top:10px">尚無會議紀錄。</p></div></div></section>
+<section id="resources"><div class="eyebrow">06 / Shared resources</div><h2>團隊共編資源</h2><p class="intro">填寫你們實際使用的共編連結。</p><div class="card"><div class="fields" id="memberFields" style="margin-top:0"><div><label for="member0">組員 1</label><input id="member0" value="Jessica" placeholder="姓名"></div><div><label for="member1">組員 2</label><input id="member1" value="Jean" placeholder="姓名"></div><div><label for="member2">組員 3</label><input id="member2" value="Johnny" placeholder="姓名"></div></div><button class="button secondary" id="saveMembers">儲存組員名稱</button></div><div class="grid links" id="linkFields" style="margin-top:12px"><div class="card"><label for="link-doc">Google Docs 共編文件</label><div class="linkrow"><input type="url" id="link-doc" value="https://docs.google.com/document/d/1p-G4rxyJofkfOCss7IQHPUFQrn-pit58Pc3G2CeJEPQ/edit?tab=t.0" placeholder="https://..."><a href="https://docs.google.com/document/d/1p-G4rxyJofkfOCss7IQHPUFQrn-pit58Pc3G2CeJEPQ/edit?tab=t.0" target="_blank" rel="noopener">開啟 ↗</a></div></div><div class="card"><label for="link-drive">Google Drive 資料夾</label><div class="linkrow"><input type="url" id="link-drive" value="" placeholder="https://..."></div></div><div class="card"><label for="link-slides">簡報 / Canva / Slides</label><div class="linkrow"><input type="url" id="link-slides" value="" placeholder="https://..."></div></div><div class="card"><label for="link-research">研究資料庫</label><div class="linkrow"><input type="url" id="link-research" value="" placeholder="https://..."></div></div></div><div class="row" style="margin-top:12px"><button class="button" id="saveLinks">儲存資源連結</button><span id="resourceStatus" class="status">連結已儲存。</span></div></section>
+<section id="share"><div class="eyebrow">07 / Share &amp; backup</div><h2>分享與備份</h2><div class="card"><div class="callout"><strong>獨立 HTML，非多人即時同步網站。</strong> 任務、Ideas 與會議紀錄儲存在目前瀏覽器；建議由一位組員管理主版本，每次會後分享最新版 HTML 或將資料貼到共編文件。各自修改不會自動合併；請定期備份。</div><div class="row"><button class="button" id="shareHtml">下載含最新紀錄的 HTML</button><button class="button secondary" id="exportJson">備份 JSON</button><button class="button secondary" id="importBtn">匯入 JSON</button><input type="file" id="importFile" accept=".json,application/json" hidden=""></div><p class="status" id="saveStatus" role="status">已儲存在本機 · 2026/12/10 下午3:38:16</p></div></section><footer>Team Atelier · Internal planning tool · 2027 Brandstorm ｜ 每週計畫為團隊建議，非官方規定。</footer></main><script type="application/json" id="snapshot">{"version":2,"updated":1796888296192,"members":["Jessica","Jean","Johnny"],"links":{"doc":"https://docs.google.com/document/d/1p-G4rxyJofkfOCss7IQHPUFQrn-pit58Pc3G2CeJEPQ/edit?tab=t.0","drive":"","slides":"","research":""},"tasks":[[{"id":"0-0","text":"確認三人目標、固定會議時間及實體會議頻率","done":false,"owner":""},{"id":"0-1","text":"完成報名資格確認、建立官方帳號與共編資料夾","done":false,"owner":""},{"id":"0-2","text":"每人研究一個 LDB 品牌與一個既有 AI 方案","done":false,"owner":""}],[{"id":"1-0","text":"整理 LDB 品牌、競品及現有 Beauty Tech","done":false,"owner":""},{"id":"1-1","text":"每人列出 3 個具體肌膚健康痛點與來源","done":false,"owner":""},{"id":"1-2","text":"設計訪談提綱、招募目標受訪者","done":false,"owner":""}],[{"id":"2-0","text":"啟動消費者、診所或藥師訪談（經同意）","done":false,"owner":""},{"id":"2-1","text":"記錄原話與行為，避免收集不必要的健康個資","done":false,"owner":""},{"id":"2-2","text":"每人提出 2–3 個問題假設","done":false,"owner":""}],[{"id":"3-0","text":"累計目標 10–15 位探索性訪談（依可行性）","done":false,"owner":""},{"id":"3-1","text":"整理需求、既有替代方案與未滿足痛點","done":false,"owner":""},{"id":"3-2","text":"每人提出 3 個解法，先不批判再討論","done":false,"owner":""}],[{"id":"4-0","text":"以痛點、差異化、AI 必要性及可行性評分","done":false,"owner":""},{"id":"4-1","text":"補查競品與萊雅技術，找出差異","done":false,"owner":""},{"id":"4-2","text":"確認優先客群及待驗證假設","done":false,"owner":""}],[{"id":"5-0","text":"進行第二輪訪談或小規模概念測試","done":false,"owner":""},{"id":"5-1","text":"確認目標使用者、價值主張與品牌契合度","done":false,"owner":""},{"id":"5-2","text":"充分討論後多數決，記錄取捨理由","done":false,"owner":""}],[{"id":"6-0","text":"畫出使用者旅程與 AI 輸入、輸出及限制","done":false,"owner":""},{"id":"6-1","text":"盤點資料、隱私、偏誤、醫療轉介與技術風險","done":false,"owner":""},{"id":"6-2","text":"製作低保真原型及初步商業模式","done":false,"owner":""}],[{"id":"7-0","text":"完成可操作的 MVP 或示意原型","done":false,"owner":""},{"id":"7-1","text":"整理收入來源、成本、通路、KPI 與規模化邏輯","done":false,"owner":""},{"id":"7-2","text":"依官方五項作品標準自評","done":false,"owner":""}],[{"id":"8-0","text":"邀請目標使用者體驗原型，記錄回饋","done":false,"owner":""},{"id":"8-1","text":"驗證使用意願、付費者與關鍵假設","done":false,"owner":""},{"id":"8-2","text":"根據回饋調整提案並記錄迭代","done":false,"owner":""}],[{"id":"9-0","text":"完成 3 頁英文簡報初稿","done":false,"owner":""},{"id":"9-1","text":"對照官方影片指定問題，完成 3 分鐘腳本","done":false,"owner":""},{"id":"9-2","text":"三人共同 Challenge，準備資料來源與證據","done":false,"owner":""}],[{"id":"10-0","text":"錄製與剪輯英文團隊影片，核對時長","done":false,"owner":""},{"id":"10-1","text":"最終審核簡報、英文、資料及官方格式","done":false,"owner":""},{"id":"10-2","text":"三人共同確認最終檔案並備份","done":false,"owner":""}],[{"id":"11-0","text":"確認三人報名資料及團隊資格","done":false,"owner":""},{"id":"11-1","text":"建議 2/28 前上傳簡報及影片","done":false,"owner":""},{"id":"11-2","text":"保存官方提交成功證明，確認無缺漏","done":false,"owner":""}],[{"id":"12-0","text":"核對台北場通知及簡報、Q&A 規則","done":false,"owner":""},{"id":"12-1","text":"分配三人講述內容、計時演練","done":false,"owner":""},{"id":"12-2","text":"整理商業、技術、醫療安全與競品常見問題","done":false,"owner":""}],[{"id":"13-0","text":"邀請外部朋友模擬評審，互相 Challenge","done":false,"owner":""},{"id":"13-1","text":"確認全員出席、交通、場地與備援檔案","done":false,"owner":""},{"id":"13-2","text":"完成最終英文演練及 Q&A 備忘錄","done":false,"owner":""}],[{"id":"14-0","text":"依主辦方規則報到及簡報","done":false,"owner":""},{"id":"14-1","text":"賽後整理評審回饋與改進方向","done":false,"owner":""},{"id":"14-2","text":"確認後續晉級通知","done":false,"owner":""}],[{"id":"15-0","text":"確認決賽規則與導師安排","done":false,"owner":""},{"id":"15-1","text":"依評審回饋強化驗證、商業模式與原型","done":false,"owner":""},{"id":"15-2","text":"進行全英文模擬決賽","done":false,"owner":""}],[{"id":"16-0","text":"確認全球賽規則、行程與正式提交要求","done":false,"owner":""},{"id":"16-1","text":"驗證跨國市場與規模化策略","done":false,"owner":""},{"id":"16-2","text":"完成全球英文簡報與 Q&A","done":false,"owner":""}]],"meetings":[[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[]],"ideas":[]}</script><script>
+const W=[
+['2026-12-12','2026-12-18','Align','團隊 kickoff','建立共識與研究分工',['確認三人目標、固定會議時間及實體會議頻率','完成報名資格確認、建立官方帳號與共編資料夾','每人研究一個 LDB 品牌與一個既有 AI 方案']],
+['2026-12-19','2026-12-25','Explore','市場與品牌地圖','先理解萊雅已經做過什麼',['整理 LDB 品牌、競品及現有 Beauty Tech','每人列出 3 個具體肌膚健康痛點與來源','設計訪談提綱、招募目標受訪者']],
+['2026-12-26','2027-01-01','Discover','使用者訪談 I','以真實情境找需求',['啟動消費者、診所或藥師訪談（經同意）','記錄原話與行為，避免收集不必要的健康個資','每人提出 2–3 個問題假設']],
+['2027-01-02','2027-01-08','Discover','洞察與創意庫','從訪談萃取共同問題',['累計目標 10–15 位探索性訪談（依可行性）','整理需求、既有替代方案與未滿足痛點','每人提出 3 個解法，先不批判再討論']],
+['2027-01-09','2027-01-15','Define','創意篩選','將選項收斂至 2–3 個',['以痛點、差異化、AI 必要性及可行性評分','補查競品與萊雅技術，找出差異','確認優先客群及待驗證假設']],
+['2027-01-16','2027-01-22','Define','鎖定核心題目','選出一個值得解決的問題',['進行第二輪訪談或小規模概念測試','確認目標使用者、價值主張與品牌契合度','充分討論後多數決，記錄取捨理由']],
+['2027-01-23','2027-01-29','Develop','AI 與產品架構','把概念變成具體使用流程',['畫出使用者旅程與 AI 輸入、輸出及限制','盤點資料、隱私、偏誤、醫療轉介與技術風險','製作低保真原型及初步商業模式']],
+['2027-01-30','2027-02-05','Develop','原型與商業模式','讓創意可以被展示及評估',['完成可操作的 MVP 或示意原型','整理收入來源、成本、通路、KPI 與規模化邏輯','依官方五項作品標準自評']],
+['2027-02-06','2027-02-12','Validate','原型測試','春節前後保留彈性',['邀請目標使用者體驗原型，記錄回饋','驗證使用意願、付費者與關鍵假設','根據回饋調整提案並記錄迭代']],
+['2027-02-13','2027-02-19','Build','英文故事線','把研究、創意與商業價值串起來',['完成 3 頁英文簡報初稿','對照官方影片指定問題，完成 3 分鐘腳本','三人共同 Challenge，準備資料來源與證據']],
+['2027-02-20','2027-02-26','Polish','內部完稿','2/26 前完成可提交版本',['錄製與剪輯英文團隊影片，核對時長','最終審核簡報、英文、資料及官方格式','三人共同確認最終檔案並備份']],
+['2027-02-27','2027-03-01','Submit','官方繳件','保留上傳緩衝',['確認三人報名資料及團隊資格','建議 2/28 前上傳簡報及影片','保存官方提交成功證明，確認無缺漏']],
+['2027-03-02','2027-03-08','Rehearse','初賽演練 I','準備現場表達',['核對台北場通知及簡報、Q&A 規則','分配三人講述內容、計時演練','整理商業、技術、醫療安全與競品常見問題']],
+['2027-03-09','2027-03-15','Rehearse','初賽演練 II','確保每個人都能回答核心問題',['邀請外部朋友模擬評審，互相 Challenge','確認全員出席、交通、場地與備援檔案','完成最終英文演練及 Q&A 備忘錄']],
+['2027-03-16','2027-03-16','Pitch','台北實體初賽','全員出席',['依主辦方規則報到及簡報','賽後整理評審回饋與改進方向','確認後續晉級通知']],
+['','','Next','台灣決賽準備（若晉級）','依官方公告重新制定時程',['確認決賽規則與導師安排','依評審回饋強化驗證、商業模式與原型','進行全英文模擬決賽']],
+['','','Next','巴黎全球賽（若晉級）','依官方公告重新制定時程',['確認全球賽規則、行程與正式提交要求','驗證跨國市場與規模化策略','完成全球英文簡報與 Q&A']]];
+const $=x=>document.getElementById(x), KEY='brandstorm.team.atelier.v1', esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])), uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,8), today=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Taipei',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
+const L=[['doc','Google Docs 共編文件'],['drive','Google Drive 資料夾'],['slides','簡報 / Canva / Slides'],['research','研究資料庫']];const F={date:'mDate',people:'mPeople',topics:'mTopics',decisions:'mDecisions',actions:'mActions',blockers:'mBlockers',next:'mNext',link:'mLink'}, I={title:'iTitle',author:'iAuthor',content:'iContent',ref:'iRef',status:'iStatus'};const strings=(o,ks)=>o&&ks.every(k=>typeof o[k]==='string');function normalize(s){if(!s||![1,2].includes(s.version)||!Number.isFinite(s.updated)||!Array.isArray(s.members)||s.members.length!==3||!s.members.every(x=>typeof x==='string')||!s.links||!Array.isArray(s.tasks)||s.tasks.length!==W.length||!s.tasks.every(a=>Array.isArray(a)&&a.every(t=>strings(t,['id','text','owner'])&&typeof t.done==='boolean'))||!Array.isArray(s.meetings)||s.meetings.length!==W.length||!s.meetings.every(a=>Array.isArray(a)&&a.every(m=>strings(m,['id',...Object.keys(F)]))))throw Error('備份格式不符');let ideas=s.ideas??[];if(!Array.isArray(ideas)||!ideas.every(x=>strings(x,['id','date',...Object.keys(I)])))throw Error('Idea 格式不符');return {...s,version:2,ideas,links:Object.fromEntries(L.map(([k])=>[k,typeof s.links[k]==='string'?s.links[k]:'']))}}
+function fresh(){return {version:2,updated:0,members:['Jessica','',''],links:Object.fromEntries(L.map(([k])=>[k,''])),tasks:W.map((w,i)=>w[5].map((text,j)=>({id:i+'-'+j,text,done:false,owner:''}))),meetings:W.map(()=>[]),ideas:[]}}let state=fresh();for(let f of [()=>JSON.parse($('snapshot').textContent),()=>JSON.parse(localStorage.getItem(KEY))])try{let s=normalize(f());if(s.updated>=state.updated)state=s}catch{}let current=()=>{let i=W.findIndex(w=>w[0]&&today>=w[0]&&today<=w[1]);return i>=0?i:today<W[0][0]?0:15},selected=current(),editId=null,ideaId=null,dirty=false,ideaDirty=false;
+function persist(){state.updated=Date.now();try{localStorage.setItem(KEY,JSON.stringify(state));$('saveStatus').textContent='已儲存在本機 · '+new Date(state.updated).toLocaleString('zh-TW')}catch{$('saveStatus').textContent='本機儲存不可用，請下載 HTML 或 JSON 備份。'}}const stats=i=>[state.tasks[i].filter(t=>t.done).length,state.tasks[i].length],pct=(a,b)=>b?Math.round(a/b*100):0,weekDate=w=>w[0]?w[0].slice(5).replace('-','/')+' – '+w[1].slice(5).replace('-','/'):'日期待公告',weekNum=i=>i<15?'W'+String(i+1).padStart(2,'0'):'NEXT',countdown=d=>{let n=Math.round((Date.parse(d)-Date.parse(today))/864e5);return n>0?n+' 天':n===0?'今天':'已過'};
+function phase(i){let [a,b]=stats(i);return b&&a===b?['完成','current']:!W[i][0]?['待晉級','']:today>W[i][1]?['待補進度','late']:i===current()?['本週 / 即將開始','current']:['待開始','']}
+function overview(){let t=state.tasks.slice(0,12).flat(),a=t.filter(x=>x.done).length,p=pct(a,t.length);$('countSubmit').textContent=countdown('2027-03-01');$('countPitch').textContent=countdown('2027-03-16');$('overall').textContent=p+'%';$('overallBar').style.width=p+'%';$('overallDetail').textContent=`${a} / ${t.length} 項繳件前任務`;$('meetingCount').textContent=state.meetings.flat().length+' 場';$('ideaCount').textContent=state.ideas.length+' 個 Idea';let n=state.tasks[current()].find(t=>!t.done),over=state.tasks.slice(0,15).reduce((a,t,i)=>a+(today>W[i][1]?t.filter(x=>!x.done).length:0),0);$('nextAction').textContent='本週焦點：'+W[current()][3]+(n?' ｜ 下一步：'+n.text:'')+(over?' ｜ '+over+' 項逾期未完成，請確認進度。':'')}
+function weeks(){$('weeklist').innerHTML=W.map((w,i)=>{let [a,b]=stats(i),[s,c]=phase(i);return `<button class="week ${i===selected?'active':''}" data-week="${i}"><div class="row between"><small>${weekNum(i)} · ${weekDate(w)}</small><span class="pill ${c}">${s}</span></div><div class="weektitle">${esc(w[3])}</div><div class="bar"><span style="width:${pct(a,b)}%"></span></div></button>`}).join('')}
+function tasks(){let [a,b]=stats(selected),w=W[selected],[s,c]=phase(selected);$('weekPhase').textContent=weekNum(selected)+' / '+w[2];$('weekTitle').textContent=w[3];$('weekGoal').textContent=weekDate(w)+' ｜ '+w[4];$('weekStatus').className='pill '+c;$('weekStatus').textContent=s;$('weekBar').style.width=pct(a,b)+'%';$('weekProgress').textContent=`${a}/${b} 完成`;$('tasks').innerHTML=state.tasks[selected].map((t,i)=>`<div class="task ${t.done?'done':''}"><input type="checkbox" data-done="${i}" aria-label="完成任務 ${esc(t.text)}" ${t.done?'checked':''}><div class="taskname">${esc(t.text)}</div><select data-owner="${i}" aria-label="負責人"><option value="">待分工</option>${state.members.map((m,j)=>`<option value="${j}" ${t.owner===String(j)?'selected':''}>${esc(m||'組員 '+(j+1))}</option>`).join('')}<option value="all" ${t.owner==='all'?'selected':''}>全員</option></select><button class="x" data-remove="${i}" aria-label="刪除任務">×</button></div>`).join('')||'<small>尚無任務。</small>'}
+function resetMeeting(m){editId=m?.id||null;for(let k in F)$(F[k]).value=m?.[k]??(k==='date'?(W[selected][0]||today):'');$('deleteMeeting').hidden=!editId;dirty=false;$('meetingStatus').textContent=editId?'編輯已儲存紀錄':'新增會議紀錄'}function readMeeting(){return {id:editId||uid(),...Object.fromEntries(Object.entries(F).map(([k,v])=>[k,$(v).value.trim()]))}}function leaveMeeting(){return !dirty||confirm('會議紀錄尚未儲存，確定離開？')}
+function meetings(){$('meetingList').innerHTML=state.meetings[selected].map((m,j)=>`<button data-meeting="${j}"><span>${esc(m.date)} · ${esc(m.people||'會議紀錄')}</span><small>${m.id===editId?'編輯中':'開啟 →'}</small></button>`).join('')||'<small>本週尚無已儲存紀錄。</small>';$('archiveList').innerHTML=state.meetings.flatMap((a,i)=>a.map((m,j)=>({m,i,j}))).sort((a,b)=>b.m.date.localeCompare(a.m.date)).map(({m,i,j})=>`<button data-archive="${i}:${j}"><span><strong>${esc(m.date)}</strong>　${esc(W[i][3])}<br><small>${esc((m.decisions||m.topics||m.people||'會議紀錄').slice(0,90))}</small></span><span>查看 →</span></button>`).join('')||'<p class="muted" style="margin-top:10px">尚無會議紀錄。</p>'}
+function selectWeek(i,m,force=false){if(!force&&!leaveMeeting())return;selected=i;resetMeeting(m||state.meetings[i].at(-1));weeks();tasks();meetings()}function update(){overview();weeks();tasks();meetings();renderIdeas()}
+$('weeklist').onclick=e=>{let b=e.target.closest('[data-week]');if(b)selectWeek(+b.dataset.week)};$('goCurrent').onclick=()=>selectWeek(current());$('tasks').onchange=e=>{let t=e.target;if(t.matches('[data-done]'))state.tasks[selected][+t.dataset.done].done=t.checked;else if(t.matches('[data-owner]'))state.tasks[selected][+t.dataset.owner].owner=t.value;else return;persist();update()};$('tasks').onclick=e=>{let b=e.target.closest('[data-remove]');if(b&&confirm('刪除任務？')){state.tasks[selected].splice(+b.dataset.remove,1);persist();update()}};$('addTask').onsubmit=e=>{e.preventDefault();let text=$('newTask').value.trim();if(text){state.tasks[selected].push({id:uid(),text,done:false,owner:''});$('newTask').value='';persist();update()}};
+$('meetingForm').oninput=()=>{dirty=true;$('meetingStatus').textContent='尚未儲存'};$('meetingForm').onsubmit=e=>{e.preventDefault();let m=readMeeting(),a=state.meetings[selected],i=a.findIndex(x=>x.id===m.id);if(i<0)a.push(m);else a[i]=m;persist();resetMeeting(m);update();$('meetingStatus').textContent='已儲存會議紀錄。'};$('newMeeting').onclick=()=>{if(leaveMeeting()){resetMeeting();meetings()}};$('meetingList').onclick=e=>{let b=e.target.closest('[data-meeting]');if(b&&leaveMeeting()){resetMeeting(state.meetings[selected][+b.dataset.meeting]);meetings()}};$('archiveList').onclick=e=>{let b=e.target.closest('[data-archive]');if(b&&leaveMeeting()){let [i,j]=b.dataset.archive.split(':').map(Number);selectWeek(i,state.meetings[i][j],true);$('weekly').scrollIntoView()}};$('deleteMeeting').onclick=()=>{if(editId&&confirm('刪除本場會議？')){state.meetings[selected]=state.meetings[selected].filter(m=>m.id!==editId);persist();resetMeeting();update()}};
+function meetingText(m,i){return `## ${m.date}｜${W[i][3]}\n出席：${m.people||'—'}\n\n討論內容：\n${m.topics||'—'}\n\n決策與原因：\n${m.decisions||'—'}\n\n下一步 / 負責人 / Deadline：\n${m.actions||'—'}\n\n卡關與支援：\n${m.blockers||'—'}\n\n下次會議：${m.next||'待確認'}\n附件：${m.link||'—'}\n`}
+async function copy(s){try{await navigator.clipboard.writeText(s);return true}catch{let t=document.createElement('textarea');t.value=s;document.body.append(t);t.select();let ok=false;try{ok=document.execCommand('copy')}catch{}t.remove();return ok}}$('copyMeeting').onclick=async()=>{$('meetingStatus').textContent=await copy(meetingText(readMeeting(),selected))?'已複製。':'無法複製，請手動選取或匯出。'};
+function safeUrl(v){try{let u=new URL(v);return ['http:','https:'].includes(u.protocol)?u.href:''}catch{return ''}}function resetIdea(m){ideaId=m?.id||null;for(let k in I)$(I[k]).value=m?.[k]??(k==='status'?'待討論':'');ideaDirty=false;$('ideaFormTitle').textContent=m?'編輯 Idea':'＋ 隨手記一個 Idea';$('ideaSubmit').textContent=m?'更新 Idea':'儲存 Idea';$('cancelIdea').hidden=!m;$('ideaStatus').textContent=''}function ideaText(m){return `## ${m.title||'未命名 Idea'}\n日期：${m.date} ｜ 提出者：${m.author||'未填'} ｜ 狀態：${m.status}\n\n${m.content}\n\n參考：${m.ref||'—'}\n`}
+function renderIdeas(){let q=$('ideaSearch').value.trim().toLowerCase(),filter=$('ideaFilter').value;let a=state.ideas.filter(x=>(!filter||x.status===filter)&&[x.title,x.content,x.author,x.ref].join(' ').toLowerCase().includes(q)).slice().reverse();$('ideaTotal').textContent='（'+state.ideas.length+'）';$('ideaList').innerHTML=a.map(x=>`<article class="card idea"><div class="row between"><small>${esc(x.date)} · ${esc(x.author||'未填姓名')}</small><span class="pill">${esc(x.status)}</span></div><h3>${esc(x.title||'未命名 Idea')}</h3><p>${esc(x.content)}</p>${x.ref?`<p class="ref" style="margin-top:8px">參考：${safeUrl(x.ref)?`<a href="${esc(safeUrl(x.ref))}" target="_blank" rel="noopener">${esc(x.ref)} ↗</a>`:esc(x.ref)}</p>`:''}<div class="row"><button class="button secondary" data-edit-idea="${esc(x.id)}">編輯</button><button class="button secondary" data-copy-idea="${esc(x.id)}">複製</button><button class="button danger" data-delete-idea="${esc(x.id)}">刪除</button></div></article>`).join('')||'<div class="card muted">'+(state.ideas.length?'沒有符合條件的靈感。':'還沒有靈感紀錄。有想法就先寫下來吧！')+'</div>'}
+$('ideaForm').oninput=()=>{ideaDirty=true;$('ideaStatus').textContent='尚未儲存'};$('ideaForm').onsubmit=e=>{e.preventDefault();let m=Object.fromEntries(Object.entries(I).map(([k,v])=>[k,$(v).value.trim()]));if(!m.content)return;let i=state.ideas.findIndex(x=>x.id===ideaId);m={id:ideaId||uid(),date:i>=0?state.ideas[i].date:today,...m};if(i>=0)state.ideas[i]=m;else state.ideas.push(m);persist();resetIdea();update();$('ideaStatus').textContent='已儲存 Idea。'};$('cancelIdea').onclick=()=>{if(!ideaDirty||confirm('放棄尚未儲存的 Idea？'))resetIdea()};$('ideaSearch').oninput=renderIdeas;$('ideaFilter').onchange=renderIdeas;$('ideaList').onclick=async e=>{let b=e.target.closest('button');if(!b)return;let id=b.dataset.editIdea||b.dataset.copyIdea||b.dataset.deleteIdea,m=state.ideas.find(x=>x.id===id);if(!m)return;if(b.dataset.editIdea){if(ideaDirty&&!confirm('放棄尚未儲存的 Idea？'))return;resetIdea(m);$('ideaForm').scrollIntoView({block:'center'})}else if(b.dataset.copyIdea){b.textContent=await copy(ideaText(m))?'已複製':'無法複製'}else if(confirm('確定刪除這個 Idea？')){state.ideas=state.ideas.filter(x=>x.id!==id);if(ideaId===id)resetIdea();persist();update()}};
+function resources(){$('memberFields').innerHTML=state.members.map((m,i)=>`<div><label for="member${i}">組員 ${i+1}</label><input id="member${i}" value="${esc(m)}" placeholder="姓名"></div>`).join('');$('linkFields').innerHTML=L.map(([k,n])=>`<div class="card"><label for="link-${k}">${n}</label><div class="linkrow"><input type="url" id="link-${k}" value="${esc(state.links[k])}" placeholder="https://...">${safeUrl(state.links[k])?`<a href="${esc(safeUrl(state.links[k]))}" target="_blank" rel="noopener">開啟 ↗</a>`:''}</div></div>`).join('')}$('saveMembers').onclick=()=>{state.members=state.members.map((_,i)=>$('member'+i).value.trim());persist();tasks();$('resourceStatus').textContent='組員名稱已儲存。'};$('saveLinks').onclick=()=>{let o={};for(let [k,n] of L){let v=$('link-'+k).value.trim();if(v&&!safeUrl(v)){$('resourceStatus').textContent=n+' 請輸入有效網址。';return}o[k]=v}state.links=o;persist();resources();$('resourceStatus').textContent='連結已儲存。'};
+function download(name,text,type){let u=URL.createObjectURL(new Blob([text],{type})),a=document.createElement('a');a.href=u;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),1200)}function canExport(){if(dirty||ideaDirty){$('saveStatus').textContent='有未儲存的會議或 Idea，請先儲存再匯出。';alert('請先儲存尚未完成的編輯。');return false}return true}$('downloadNotes').onclick=()=>{if(canExport())download('Brandstorm_Meeting_Notes.md','# Brandstorm 2027｜Meeting Notes\n\n'+state.meetings.flatMap((a,i)=>a.map(m=>meetingText(m,i))).join('\n---\n\n'),'text/markdown;charset=utf-8')};$('exportIdeas').onclick=()=>{if(canExport())download('Brandstorm_Ideas.md','# Brandstorm 2027｜Idea Bank\n\n'+state.ideas.map(ideaText).join('\n---\n\n'),'text/markdown;charset=utf-8')};$('exportJson').onclick=()=>{if(canExport())download('Brandstorm_backup_'+today+'.json',JSON.stringify(state,null,2),'application/json')};$('shareHtml').onclick=()=>{if(!canExport())return;let clone=document.documentElement.cloneNode(true);clone.querySelector('#snapshot').textContent=JSON.stringify(state).replace(/</g,'\\u003c');download('Brandstorm_Team_Workspace_'+today+'.html','<!doctype html>\n'+clone.outerHTML,'text/html;charset=utf-8')};$('importBtn').onclick=()=>$('importFile').click();$('importFile').onchange=async e=>{let f=e.target.files[0];e.target.value='';if(!f)return;try{let s=normalize(JSON.parse(await f.text()));if(!confirm('匯入會取代所有本機已儲存資料（不會合併），確定嗎？'))return;if((dirty||ideaDirty)&&!confirm('尚有未儲存內容，確定放棄？'))return;state=s;persist();resources();resetIdea();selectWeek(current(),null,true);update()}catch(err){$('saveStatus').textContent='匯入失敗：'+err.message}};window.addEventListener('beforeunload',e=>{if(dirty||ideaDirty){e.preventDefault();e.returnValue=''}});resources();resetIdea();selectWeek(selected,null,true);update();$('saveStatus').textContent=state.updated?'已載入紀錄版本：'+new Date(state.updated).toLocaleString('zh-TW'):'尚未有本機紀錄。';
+</script>
+<script>globalThis.__codexVisualizationInitialGlobals={"statePersistence":"none","stateModelContext":"none","visualizationStyleVariables":{"--accent":"rgb(232, 243, 254)","--accent-foreground":"rgb(44, 103, 197)","--background":"rgb(252, 252, 252)","--border":"rgba(0, 0, 0, 0.1)","--border-strong":"rgba(0, 0, 0, 0.15)","--card":"color-mix(in oklab, rgb(13, 13, 13) 5%, transparent)","--card-foreground":"rgb(13, 13, 13)","--corner-shape":"round","--control-spacing":"12px","--cursor-interaction":"pointer","--destructive":"rgb(146, 59, 15)","--font-mono":"ui-monospace, SFMono-Regular, \"SF Mono\", menlo, consolas, \"Liberation Mono\", monospace","--font-sans":"-apple-system-body, ui-sans-serif, -apple-system, system-ui, \"Segoe UI\", Helvetica, \"Apple Color Emoji\", Arial, sans-serif, \"Segoe UI Emoji\", \"Segoe UI Symbol\"","--font-size-base":"16px","--font-weight-normal":"400","--foreground":"rgb(13, 13, 13)","--input":"rgba(0, 0, 0, 0.15)","--muted":"color-mix(in srgb, rgb(13, 13, 13) 10%, transparent)","--muted-foreground":"rgb(143, 143, 143)","--popover":"rgb(255, 255, 255)","--popover-foreground":"rgb(13, 13, 13)","--primary":"rgb(44, 103, 197)","--primary-foreground":"rgb(255, 255, 255)","--radius":"8px","--radius-2xl":"16px","--radius-lg":"8px","--radius-md":"6px","--radius-sm":"4px","--ring":"rgb(1, 105, 204)","--secondary":"rgb(243, 243, 243)","--secondary-foreground":"rgb(13, 13, 13)","--blue":"rgb(2, 133, 255)","--orange":"rgb(251, 106, 34)","--green":"rgb(4, 184, 76)","--red":"rgb(250, 66, 62)","--purple":"rgb(146, 79, 247)","--yellow":"rgb(255, 195, 0)","--visualize-paint-gutter":"0px","--viz-series-1":"rgb(44, 103, 197)","--viz-series-2":"#f2893c","--viz-series-3":"#5ec978","--viz-series-4":"#ea77b0","--viz-series-5":"#9a7aeb","--viz-series-6":"#3db9b0"},"visualizationTheme":"light"};</script>
+<style id="codex-visualization-host-theme">
+:root {}
+</style>
+<script>
+(() => {
+  // Host colors are defaults; later authored styles can give the same names
+  // their own meaning (for example, --muted as a chart's label color).
+  const hostStyles = document.getElementById("codex-visualization-host-theme");
+  const hostStyle = hostStyles.sheet.cssRules[0].style;
+  // Typography, geometry and interaction cursors still follow the host.
+  const styleForProperty = (property) =>
+    /^--(?:font-|radius|corner-shape$|control-spacing$|cursor-interaction$|icon-size$|page-content-inline-inset$|page-header-clearance$|text-page-body$|visualize-paint-gutter$)/.test(property)
+      ? document.documentElement.style
+      : hostStyle;
+  const initialGlobals =
+    globalThis.__codexVisualizationInitialGlobals ?? globalThis.openai;
+  delete globalThis.__codexVisualizationInitialGlobals;
+  if (initialGlobals?.statePersistence != null) {
+    globalThis.openai ??= {};
+    globalThis.openai.statePersistence = initialGlobals.statePersistence;
+    globalThis.openai.stateModelContext = initialGlobals.stateModelContext ?? "none";
+  }
+  if (!false) {
+    return;
+  }
+  let appliedProperties = [];
+  const applyHostStyleVariables = (styleVariables) => {
+    if (styleVariables == null || typeof styleVariables !== "object") {
+      return;
+    }
+    document.documentElement.toggleAttribute(
+      "data-visualize-page-inline-inset", typeof styleVariables["--page-content-inline-inset"] === "string",
+    );
+    document.documentElement.toggleAttribute(
+      "data-visualize-page-header", typeof styleVariables["--page-header-clearance"] === "string",
+    );
+    document.documentElement.toggleAttribute(
+      "data-visualize-live", typeof styleVariables["--font-line-height-base"] === "string",
+    );
+    for (const property of appliedProperties) {
+      styleForProperty(property).removeProperty(property);
+    }
+    appliedProperties = [];
+    for (const [property, value] of Object.entries(styleVariables)) {
+      if (property.startsWith("--") && typeof value === "string") {
+        styleForProperty(property).setProperty(property, value);
+        appliedProperties.push(property);
+      }
+    }
+  };
+
+  const syncHostStyles = (globals) => {
+    applyHostStyleVariables(globals?.visualizationStyleVariables);
+    if (globals?.visualizationTheme != null) {
+      hostStyles.dataset.visualizationTheme = globals.visualizationTheme;
+    }
+    const sandboxDocument = globalThis.frameElement?.ownerDocument;
+    if (sandboxDocument != null && globals?.visualizationTheme != null) {
+      let colorSchemeMeta = sandboxDocument.querySelector(
+        'meta[name="color-scheme"]',
+      );
+      if (colorSchemeMeta == null) {
+        colorSchemeMeta = sandboxDocument.createElement("meta");
+        colorSchemeMeta.name = "color-scheme";
+        sandboxDocument.head.appendChild(colorSchemeMeta);
+      }
+      colorSchemeMeta.content = globals.visualizationTheme;
+      sandboxDocument.documentElement.style.colorScheme =
+        globals.visualizationTheme;
+      // Paint the host surface behind transparent saved visualization documents.
+      sandboxDocument.documentElement.style.backgroundColor =
+        hostStyle.getPropertyValue("--background");
+    }
+  };
+
+  syncHostStyles(initialGlobals);
+  globalThis.addEventListener("openai:set_globals", (event) => {
+    syncHostStyles(event.detail?.globals);
+  });
+})();
+</script>
+
+
+
+
+<script>
+(() => {
+  const reportEnvironmentError = (value) => {
+    const error = value instanceof Error ? value : new Error(String(value));
+    void globalThis.openai
+      .callTool(
+        "__codex_inline_visualization_error__",
+        {
+          message: error.message,
+          name: error.name,
+          stack: error.stack,
+        },
+      )
+      .catch(() => {});
+  };
+  const scriptSourceForRepair = (source) => {
+    if (!source) { return ""; }
+    try {
+      const base = new globalThis.URL("https://visualization.invalid/");
+      const url = new globalThis.URL(source, base);
+      if (url.protocol !== "http:" && url.protocol !== "https:") {
+        return url.protocol;
+      }
+      url.username = "";
+      url.password = "";
+      url.search = "";
+      url.hash = "";
+      if (url.origin === base.origin && !source.startsWith("//")) {
+        return url.pathname;
+      }
+      return url.href;
+    } catch {
+      return "";
+    }
+  };
+
+  globalThis.addEventListener("error", (event) => {
+    if (event.target?.localName === "script") {
+      // A script's own onerror may render a fallback or load an alternative.
+      // Let that handler run; failures it throws still reach the global error path.
+      const handlesError = typeof event.target.onerror === "function";
+      globalThis.queueMicrotask(() => {
+        if (!handlesError && !event.defaultPrevented) {
+          const source = scriptSourceForRepair(
+            event.target.getAttribute("src")?.trim().slice(0, 2048),
+          );
+          const error = new Error(source
+            ? "Visualization script could not be loaded: " + source
+            : "Visualization script could not be loaded");
+          error.name = "VisualizationScriptLoadError";
+          reportEnvironmentError(error);
+        }
+      });
+    } else if (event.target === globalThis) {
+      // The browser defers resize notifications to another frame; no script threw.
+      if (event.error == null && (
+        event.message === "ResizeObserver loop completed with undelivered notifications." ||
+        event.message === "ResizeObserver loop limit exceeded"
+      )) {
+        return;
+      }
+      reportEnvironmentError(event.error ?? event.message);
+    }
+  }, true);
+  globalThis.addEventListener("unhandledrejection", (event) => {
+    reportEnvironmentError(event.reason);
+  });
+})();
+</script>
+<script id="codex-visualization-variants">
+(() => {
+  let previousSnapshot = "[]";
+  let roots = [];
+  const report = () => {
+    roots = Array.from(
+      document.querySelectorAll(".viz-carousel[data-active-variant]"),
+    ).slice(0, 32);
+    const selectedVariants = roots.flatMap((root, carousel) => {
+      const variant = root.dataset.activeVariant;
+      const label = root.getAttribute("aria-label")?.slice(0, 256);
+      return variant ? [{
+        carousel,
+        ...(label == null ? {} : { label }),
+        variant: variant.slice(0, 256),
+      }] : [];
+    });
+    const snapshot = JSON.stringify(selectedVariants);
+    if (snapshot !== previousSnapshot) {
+      previousSnapshot = snapshot;
+      void globalThis.openai.callTool("__codex_visualization_annotations__", {
+        type: "variants",
+        selectedVariants,
+      }).catch(() => {});
+    }
+  };
+  const observer = new MutationObserver((records) => {
+    if (records.some((record) => record.type === "attributes") || roots.some((root) => !root.isConnected)) {
+      report();
+    }
+  });
+  observer.observe(document, {
+    childList: true,
+    subtree: true,
+    attributes: true,
+    attributeFilter: ["data-active-variant"],
+  });
+  report();
+  globalThis.addEventListener("pagehide", () => observer.disconnect(), { once: true });
+})();
+</script>
+<script>
+(() => {
+  const selectorInRoot = (target, root) => {
+    const parts = [];
+    for (let element = target; element != null && parts.length < 64; element = element.parentElement) {
+      const id = element.id && globalThis.CSS?.escape?.(element.id);
+      if (id && id.length <= 256) {
+        const selector = ["#" + id, ...parts].join(" > ");
+        const matches = root.querySelectorAll(selector);
+        if (matches.length === 1 && matches[0] === target) {
+          return selector;
+        }
+      }
+      let index = 1;
+      for (let sibling = element.previousElementSibling; sibling != null; sibling = sibling.previousElementSibling) {
+        if (sibling.localName === element.localName) { index += 1; }
+      }
+      const tag = globalThis.CSS?.escape?.(element.localName) ?? element.localName;
+      parts.unshift(tag + ":nth-of-type(" + index + ")");
+      if (parts.join(" > ").length > 1024) { return null; }
+      if (element.parentElement == null) {
+        const selector = parts.join(" > ");
+        const matches = root.querySelectorAll(selector);
+        return matches.length === 1 && matches[0] === target ? selector : null;
+      }
+    }
+    return null;
+  };
+  const describeTarget = (element) => {
+    if (element == null || !element.isConnected) { return undefined; }
+    const tagName = element.localName.toLowerCase();
+    if (!/^[a-z][a-z0-9-]{0,63}$/.test(tagName)) { return undefined; }
+    const parts = [];
+    let current = element;
+    for (let depth = 0; depth < 16; depth += 1) {
+      const root = current.getRootNode();
+      const selector = selectorInRoot(current, root);
+      if (selector == null) { return undefined; }
+      parts.unshift(selector);
+      if (root === document) {
+        const selector = parts.length === 1 ? parts[0] : "shadow:" + parts.join(">>>");
+        if (selector.length > 1024) { return undefined; }
+        const label = (element.getAttribute("aria-label") || element.getAttribute("title") || "")
+          .replace(/[\u0000-\u001f\u007f-\u009f\u061c\u200e\u200f\u2028-\u202e\u2066-\u2069]/gu, " ")
+          .replace(/\s+/g, " ").trim().slice(0, 160);
+        return { selector, tagName, ...(label ? { label } : {}) };
+      }
+      if (!(root instanceof ShadowRoot) || root.mode !== "open") { return undefined; }
+      current = root.host;
+    }
+    return undefined;
+  };
+  let previousSnapshot = JSON.stringify({ isHovering: false });
+  const reportHover = (event, isHovering, isTouch = false, target) => {
+    const report = isTouch
+      ? { isHovering: false, pointerType: "touch" }
+      : { isHovering, ...(isHovering && target != null ? { target } : {}) };
+    const snapshot = JSON.stringify(report);
+    if (snapshot === previousSnapshot) {
+      return;
+    }
+    previousSnapshot = snapshot;
+    void globalThis.openai
+      .callTool(
+        "__codex_inline_visualization_hover__",
+        { ...report, eventTime: globalThis.performance.timeOrigin + event.timeStamp },
+      )
+      .catch(() => {});
+  };
+
+  let hoveredElement;
+  let isTouchHover = false;
+  let latestHover = null;
+  let latestResetTime = 0;
+  const handlePointerHover = (event) => {
+    const isTouch = event.pointerType === "touch";
+    const element = isTouch ? undefined : event.composedPath().find((element) => element instanceof Element);
+    latestHover = { event, element, isTouch };
+    if (event.type === "pointermove" && element === hoveredElement && isTouch === isTouchHover) {
+      return;
+    }
+    hoveredElement = element;
+    isTouchHover = isTouch;
+    reportHover(event, !isTouch, isTouch, isTouch ? undefined : describeTarget(element));
+  };
+  const clearHover = (event) => {
+    hoveredElement = undefined;
+    isTouchHover = false;
+    latestHover = null;
+    reportHover(event, false);
+  };
+  globalThis.addEventListener("openai:set_globals", (event) => {
+    const resetTime = event.detail?.globals?.visualizationHoverReset;
+    if (typeof resetTime !== "number" || !Number.isFinite(resetTime) || resetTime <= latestResetTime) {
+      return;
+    }
+    latestResetTime = resetTime;
+    const latest = latestHover;
+    hoveredElement = undefined;
+    isTouchHover = false;
+    latestHover = null;
+    previousSnapshot = JSON.stringify({ isHovering: false });
+    // A host-observed exit can arrive after the pointer has already reentered.
+    if (latest != null && globalThis.performance.timeOrigin + latest.event.timeStamp > resetTime) {
+      latestHover = latest;
+      hoveredElement = latest.element;
+      isTouchHover = latest.isTouch;
+      reportHover(latest.event, !latest.isTouch, latest.isTouch,
+        latest.isTouch ? undefined : describeTarget(latest.element));
+    }
+  });
+  globalThis.addEventListener("pointerover", handlePointerHover, { capture: true });
+  // Moves between descendants in one shadow root do not emit pointerover outside
+  // that root. The identity guard avoids selector work while a target is unchanged.
+  globalThis.addEventListener("pointermove", handlePointerHover, { capture: true });
+  globalThis.addEventListener(
+    "pointerout",
+    (event) => {
+      if (event.pointerType !== "touch" && event.relatedTarget == null) {
+        clearHover(event);
+      }
+    },
+    { capture: true },
+  );
+  globalThis.addEventListener("pagehide", clearHover);
+})();
+</script>
+<script>
+(() => {
+  const report = (tool, args) => void globalThis.openai.callTool(tool, args).catch(() => {});
+  const reportInput = (method) => report("__codex_inline_visualization_input__", { method });
+  globalThis.addEventListener("pointerdown", () => reportInput("pointer"), { capture: true });
+  globalThis.addEventListener("keydown", (event) => {
+    if (!event.isComposing && event.key !== "Shift" && !event.altKey && !event.ctrlKey && !event.metaKey) {
+      reportInput(["Tab","ArrowLeft","ArrowRight","ArrowUp","ArrowDown"].includes(event.key) ? "keyboard-navigation" : "keyboard");
+    }
+  }, { capture: true });
+
+  const bubbledClicks = new WeakSet();
+  const interactiveSelector = [
+    "button", "input", "select", "textarea", "label", "summary", "a[href]",
+    "audio[controls]", "video[controls]", "[onclick]", "[data-visualization-interactive]",
+    '[contenteditable]:not([contenteditable="false"])',
+    ...[
+      "button", "checkbox", "combobox", "gridcell", "link", "listbox",
+      "menuitem", "menuitemcheckbox", "menuitemradio", "option", "radio",
+      "scrollbar", "searchbox", "slider", "spinbutton", "switch", "tab",
+      "textbox", "treeitem",
+    ].map((role) => '[role~="' + role + '"]'),
+  ].join(",");
+
+  globalThis.addEventListener("click", (event) => bubbledClicks.add(event));
+  globalThis.addEventListener("click", (event) => {
+    // Capture the path before a control can remove itself. Custom delegated
+    // controls can opt in with data-visualization-interactive.
+    const elements = event.composedPath().filter((target) => target instanceof Element);
+    const control = elements.find((element) => element.matches(interactiveSelector));
+    const widgetControl = event.isTrusted && control != null &&
+      !control.matches('img, [role~="img"]') &&
+      !elements.some((element) => element.matches('a[href], [role~="link"]'));
+    const isInteractiveTarget = control != null || elements.some((element) =>
+      element.hasAttribute("tabindex") && element.tabIndex >= 0) ||
+      (elements[0] != null && getComputedStyle(elements[0]).cursor === "pointer");
+    // Picking a Design target cancels native focus and can leave Escape in the wrapper.
+    if (event.isTrusted && event.button === 0 && globalThis.openai?.visualizationAnnotation?.active &&
+      globalThis.frameElement?.ownerDocument.hasFocus() && !document.hasFocus()) {
+      globalThis.focus();
+    }
+    // Use a task, not a microtask: native dispatch can run microtasks between
+    // listeners. Propagation flags are reset when dispatch finishes:
+    // https://dom.spec.whatwg.org/#concept-event-dispatch
+    globalThis.setTimeout(() => report("__codex_inline_visualization_click__", {
+      ...(widgetControl ? {widgetControl: true} : {}),
+      isInteractive: isInteractiveTarget || event.defaultPrevented ||
+        (event.bubbles && !bubbledClicks.has(event)),
+    }), 0);
+  }, { capture: true });
+})();
+</script>
+<script>
+(() => {
+  const handlesArrows = (element) => element.matches('input, textarea, select, [role="slider"], [role="spinbutton"], [role="combobox"], [role="listbox"], [role="grid"], [role="tree"], [role="tablist"], [role="menu"]') ||
+    (element.scrollWidth > element.clientWidth && ["auto", "scroll"].includes(globalThis.getComputedStyle(element).overflowX));
+  globalThis.addEventListener("keydown", (event) => {
+    if (event.isComposing || event.altKey || event.ctrlKey || event.metaKey ||
+      event.shiftKey || !["ArrowLeft", "ArrowRight", "Escape"].includes(event.key)) {
+      return;
+    }
+    const elements = event.composedPath().filter((node) => node instanceof HTMLElement);
+    if (event.key !== "Escape" && (globalThis.openai?.displayMode !== "fullscreen" ||
+      elements[0]?.matches(":read-write") || elements.some(handlesArrows))) { return; }
+    // Let the widget handle the key before forwarding it across the sandbox.
+    globalThis.setTimeout(() => {
+      if (!event.defaultPrevented && globalThis.openai?.displayMode === "fullscreen") {
+        void globalThis.openai.callTool("__codex_inline_visualization_preview_key__", {
+          key: event.key,
+        }).catch(() => {});
+      }
+    }, 0);
+  });
+})();
+</script>
+
+
+
+
+
+
+
+
+<script>
+(() => {
+  const contentRange = document.createRange();
+  let waitingForStreamRoot = false ? document.querySelector("main") : null;
+  const markStreamReady = () => {
+    waitingForStreamRoot = null;
+    globalThis.removeEventListener("openai:set_globals", onStreamGlobals);
+    void globalThis.openai.callTool("__codex_inline_visualization_ready__", {}).catch(() => {});
+  };
+  const onStreamGlobals = (event) => {
+    const update = event.detail?.globals?.__appBlockStream;
+    if (update?.isFinal) {
+      markStreamReady();
+    } else if (update != null) {
+      scheduleHeightReport();
+    }
+  };
+  const measureChild = (child, bodyStyle) => {
+    const rect = child.getBoundingClientRect();
+    // Child margins can collapse above the root without adding to its height.
+    // The host adds body padding separately.
+    return Math.max(child.scrollHeight, rect.height) + Math.max(
+      0,
+      rect.top - document.body.getBoundingClientRect().top - parseFloat(bodyStyle.paddingTop),
+    );
+  };
+  let previousMeasurement = null;
+  let lastReportedHeight;
+  let heightReportTimer = null;
+  const reportHeight = () => {
+    const bodyChildren = Array.from(document.body.children).filter(
+      (element) =>
+        element.tagName !== "SCRIPT" &&
+        element.tagName !== "STYLE" &&
+        element.getAttribute("role") !== "tooltip",
+    );
+    const bodyStyle = globalThis.getComputedStyle(document.body);
+    const viewportWidth = globalThis.innerWidth;
+    const gutter = 2 * parseFloat(bodyStyle.getPropertyValue("--visualize-paint-gutter"));
+    // Follow the host inset even when the guest adds its own body padding.
+    const pageInset = parseFloat(bodyStyle.getPropertyValue("--page-content-inline-inset"));
+    const inlinePadding = Number.isFinite(pageInset) ? 2 * pageInset : gutter;
+    const contentWidth = Math.max(0, Math.round(viewportWidth - (
+      Number.isFinite(inlinePadding) ? inlinePadding : parseFloat(bodyStyle.paddingLeft) + parseFloat(bodyStyle.paddingRight)
+    )));
+    let contentHeight;
+    if (bodyChildren.length === 0) {
+      contentRange.selectNodeContents(document.body);
+      contentHeight = contentRange.getBoundingClientRect().height;
+    } else if (bodyChildren.length === 1) {
+      contentHeight = measureChild(bodyChildren[0], bodyStyle);
+    } else {
+      const bodyTop = document.body.getBoundingClientRect().top;
+      contentHeight = Math.max(
+        ...bodyChildren.map(
+          (bodyChild) => bodyChild.getBoundingClientRect().bottom - bodyTop,
+        ),
+      );
+    }
+    // A short first line is drawable before the chart is tall enough for a graphical preview.
+    // Check before deduplicating height: text can arrive inside a fixed-height empty box.
+    if (waitingForStreamRoot != null && contentWidth > 0 && (
+      contentHeight >= 32 ||
+      (contentHeight > 0 && waitingForStreamRoot.innerText.trim() !== "")
+    )) {
+      markStreamReady();
+    }
+    const viewportHeight = globalThis.innerHeight;
+    const previous = previousMeasurement;
+    const sameWidth = viewportWidth === previous?.viewportWidth && contentWidth === previous.contentWidth;
+    // At fractional zoom, innerHeight and CSS heights can round a pixel apart.
+    const matchesViewport = (height) => Math.abs(height - viewportHeight) <= 1;
+    const root = bodyChildren.length === 1 ? bodyChildren[0] : null;
+    const minimum = root && parseFloat(globalThis.getComputedStyle(root).minHeight);
+    let initialMinimum = matchesViewport(minimum) ? minimum : null;
+    let tracksViewportHeight = false;
+    if (
+      lastReportedHeight > 0 &&
+      initialMinimum != null &&
+      root === previous?.root &&
+      previous.initialMinimum != null
+    ) {
+      // Keep the same minimum while waiting for the host to resize the frame
+      // and when it acknowledges our height with the paint gutter added.
+      if (gutter > 0 && (
+        viewportHeight === previous.viewportHeight ||
+        matchesViewport(Math.ceil(lastReportedHeight) + gutter)
+      )) {
+        initialMinimum = previous.initialMinimum;
+        // A width-based minimum can match the viewport during a drag. Wait
+        // for a height-only resize before treating the match as feedback.
+        tracksViewportHeight = previous.tracksViewportHeight ||
+          (sameWidth && !matchesViewport(previous.viewportHeight));
+      }
+    }
+    previousMeasurement = {
+      contentHeight, contentWidth, viewportHeight, viewportWidth, root, initialMinimum, tracksViewportHeight,
+    };
+
+    // Measure wrapped content at the original minimum. Also correct any
+    // growth reported before the first height-only resize.
+    if (tracksViewportHeight && !matchesViewport(initialMinimum) && matchesViewport(contentHeight)) {
+      if (sameWidth && (previous.tracksViewportHeight || previous.viewportHeight === initialMinimum)) {
+        return;
+      }
+      const authoredStyle = root.getAttribute("style");
+      root.setAttribute("style", root.style.cssText + " min-height: " + initialMinimum + "px !important;");
+      try {
+        contentHeight = measureChild(root, bodyStyle);
+      } finally {
+        if (authoredStyle == null) {
+          root.removeAttribute("style");
+        } else {
+          root.setAttribute("style", authoredStyle);
+        }
+      }
+      if (sameWidth && contentHeight === lastReportedHeight) {
+        return;
+      }
+    } else if (
+      sameWidth &&
+      contentHeight - previous.contentHeight === viewportHeight - previous.viewportHeight
+    ) {
+      return;
+    }
+    lastReportedHeight = contentHeight;
+    void globalThis.openai
+      .callTool(
+        "__codex_inline_visualization_height__",
+        { height: contentHeight, width: contentWidth },
+      )
+      .catch(() => {});
+  };
+  const scheduleHeightReport = () => {
+    if (heightReportTimer != null) {
+      return;
+    }
+    // Offscreen frames can suspend animation callbacks while their content loads.
+    heightReportTimer = globalThis.setTimeout(() => {
+      heightReportTimer = null;
+      reportHeight();
+    }, 0);
+  };
+
+  const resizeObserver = new ResizeObserver(scheduleHeightReport);
+  const observeBodyChildren = () => {
+    for (const element of document.body.children) {
+      resizeObserver.observe(element);
+    }
+  };
+  resizeObserver.observe(document.body);
+  observeBodyChildren();
+  new MutationObserver(() => {
+    observeBodyChildren();
+    scheduleHeightReport();
+  }).observe(document.body, {
+    childList: true,
+    subtree: true,
+    attributes: true,
+    attributeFilter: ["style", "class", "height", "width"],
+  });
+  globalThis.addEventListener("resize", scheduleHeightReport);
+  if (waitingForStreamRoot != null) {
+    globalThis.addEventListener("openai:set_globals", onStreamGlobals);
+    if (globalThis.openai?.__appBlockStream?.isFinal) {
+      markStreamReady();
+    }
+  }
+  reportHeight();
+})();
+</script>
+<style>
+html, body {
+  scrollbar-width: none !important;
+  
+}
+html::-webkit-scrollbar, body::-webkit-scrollbar { display: none !important; }
+</style>
+
+</body></html>
